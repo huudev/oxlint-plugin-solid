@@ -2,5 +2,5 @@
 . "$(dirname "$0")/_/husky.sh"
 
 pnpm run docs
-git add README.md packages/eslint-plugin-solid/README.md packages/eslint-plugin-solid/docs/*
+git add README.md packages/oxlint-plugin-solid/README.md packages/oxlint-plugin-solid/docs/*
 pnpm lint-staged

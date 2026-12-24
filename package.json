@@ -1,24 +1,21 @@
 {
-  "name": "eslint-plugin-solid-monorepo",
+  "name": "oxlint-plugin-solid-monorepo",
   "private": true,
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "build": "turbo run turbo:build",
-    "ci": "PARSER=all turbo run turbo:build turbo:test turbo:docs turbo:lint turbo:tsc",
-    "docs": "turbo run turbo:docs",
-    "lint": "turbo run turbo:lint",
+    "build": "pnpm --filter @huudev/oxlint-plugin-solid run build",
+    "check-type": "pnpm --filter @huudev/oxlint-plugin-solid run check-type",
+    "ci": "pnpm run lint && pnpm run check-type && pnpm run build && pnpm run test",
+    "docs": "pnpm --filter @huudev/oxlint-plugin-solid run docs && node -e \"fs.copyFileSync('packages/oxlint-plugin-solid/README.md', 'README.md')\"",
+    "format": "prettier --write \"packages/*/{src,test,scripts}/**/*.{ts,mts}\" \"test/*.{ts,json}\"",
+    "lint": "oxlint --deny-warnings",
     "prepare": "husky install",
-    "test": "turbo run turbo:test",
-    "tsc": "turbo run turbo:tsc",
-    "turbo:docs": "cp packages/eslint-plugin-solid/README.md README.md",
-    "turbo:lint": "eslint --max-warnings=0",
-    "turbo:tsc": "tsc",
-    "version": "node scripts/version.js"
+    "test": "pnpm -r run test"
   },
   "lint-staged": {
-    "*.{js,jsx,ts,tsx}": [
-      "pnpm lint -- --no-warn-ignored --fix",
+    "*.{js,jsx,ts,tsx,mts}": [
+      "oxlint --fix",
       "prettier --write"
     ]
   },
@@ -29,21 +26,11 @@
     "printWidth": 100
   },
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
-    "@tsconfig/node20": "^20.1.4",
-    "@types/node": "^22",
-    "@types/prettier": "^2.7.3",
-    "eslint": "^10.0.0",
-    "eslint-plugin-eslint-plugin": "^7.6.1",
-    "globals": "^17.0.0",
     "husky": "^8.0.3",
     "lint-staged": "^16.4.0",
+    "oxlint": "1.99.0",
     "prettier": "^2.8.8",
-    "prettier-plugin-packagejson": "^2.5.1",
-    "semver": "^7.6.0",
-    "turbo": "^2.10.9",
-    "typescript": "^5.9.0",
-    "typescript-eslint": "^8.67.0"
+    "prettier-plugin-packagejson": "^2.5.1"
   },
   "packageManager": "pnpm@11.21.0"
 }

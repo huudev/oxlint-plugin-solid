@@ -3,14 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "vitest --run",
-    "turbo:test": "vitest --run"
+    "test": "vitest --run"
   },
   "devDependencies": {
-    "eslint": "^10.0.0",
-    "eslint-plugin-solid": "workspace:^",
-    "eslint-solid-standalone": "workspace:^",
-    "oxlint": "^1.78.0",
+    "@huudev/oxlint-plugin-solid": "workspace:^",
+    "oxlint": "1.99.0",
     "vitest": "^4.1.11"
   }
 }

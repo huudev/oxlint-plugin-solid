@@ -1,50 +1,22 @@
 name: CI
 on:
   push:
-    branches: ["main"]
+    branches: [main]
   pull_request:
-    types: [opened, synchronize]
+permissions:
+  contents: read
 jobs:
-  build:
-    name: Build
+  ci:
     runs-on: ubuntu-latest
-    permissions:
-      id-token: write
     strategy:
       matrix:
-        node: ["22", "24", "26"]
+        node: ["22", "24"]
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v4
-        with:
-          run_install: false
-
-      - name: Install node
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node }}
-          cache: "pnpm"
-          registry-url: https://registry.npmjs.org/
-
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
-
-      - name: Cache turbo setup
-        uses: actions/cache@v4
-        with:
-          path: .turbo
-          key: ${{ runner.os }}-turbo-${{ github.sha }}
-          restore-keys: |
-            ${{ runner.os }}-turbo-
-
-      - name: Run CI with turbo
-        run: pnpm run ci
-
-      # Publishes via npm Trusted Publishing (OIDC) — requires the GitHub repo and workflow to be
-      # registered as a trusted publisher for both packages on npmjs.com. No token needed.
-      - name: Publish to npm if needed
-        if: github.ref == 'refs/heads/main' && matrix.node == '22'
-        run: pnpm publish -r --no-git-checks
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run ci

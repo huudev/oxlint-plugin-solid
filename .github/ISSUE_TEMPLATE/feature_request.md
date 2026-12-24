@@ -3,7 +3,6 @@ name: Feature request
 about: Tell us about a rule, option, or other feature you'd like to see added to the plugin
 title: ""
 labels: "enhancement"
-assignees: joshwilsonvu
 ---
 
 **Describe the need**

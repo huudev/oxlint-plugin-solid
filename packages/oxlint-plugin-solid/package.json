@@ -1,0 +1,67 @@
+{
+  "name": "@huudev/oxlint-plugin-solid",
+  "version": "0.21.0",
+  "description": "Solid-specific linting rules for Oxlint.",
+  "keywords": [
+    "oxc",
+    "oxlint",
+    "oxlint-plugin",
+    "reactivity",
+    "solid",
+    "solidjs"
+  ],
+  "homepage": "https://github.com/huudev/eslint-plugin-solid#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huudev/eslint-plugin-solid.git",
+    "directory": "packages/oxlint-plugin-solid"
+  },
+  "license": "MIT",
+  "author": "Josh Wilson <joshwilsonvu@gmail.com>",
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.js",
+    "./configs/*": "./dist/configs/*.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "THIRD_PARTY_LICENSES.md"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "check-type": "tsc -p .",
+    "docs": "tsx scripts/docs.mts",
+    "test": "vitest --run"
+  },
+  "dependencies": {
+    "eslint-visitor-keys": "^3.4.3",
+    "estraverse": "^5.3.0",
+    "is-html": "^2.0.0",
+    "kebab-case": "^1.0.2",
+    "known-css-properties": "^0.30.0",
+    "parse5": "^7.3.0",
+    "style-to-object": "^1.0.6",
+    "validate-html-nesting": "^1.2.4"
+  },
+  "devDependencies": {
+    "@eslint-community/eslint-utils": "^4.8.0",
+    "@oxlint/plugins": "1.99.0",
+    "@types/estraverse": "^5.1.7",
+    "@types/is-html": "^2.0.2",
+    "@types/node": "^22",
+    "markdown-magic": "^3.3.0",
+    "oxlint": "1.99.0",
+    "prettier": "^2.8.8",
+    "tsdown": "^0.23.12",
+    "tsx": "^4.17.0",
+    "typescript": "^5.9.0",
+    "vitest": "^4.1.11"
+  },
+  "peerDependencies": {
+    "oxlint": ">=1.78.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
