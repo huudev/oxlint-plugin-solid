@@ -1,8 +1,9 @@
 # Changelog
 
-## 0.21.0
+## 0.1.0
 
 First release as `@huudev/oxlint-plugin-solid`, an Oxlint-only fork of `eslint-plugin-solid` 0.20.1.
+It was briefly published as 0.21.0; the version now starts over under the new package name.
 
 - Rules are typed against `@oxlint/plugins` and tested with Oxlint's `RuleTester`. Rule behavior is
   unchanged.

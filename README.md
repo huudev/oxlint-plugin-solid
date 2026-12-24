@@ -14,7 +14,7 @@ The simplest way is the tarball attached to each
 also works in CI and on hosts like Cloudflare Pages:
 
 ```sh
-pnpm add -D oxlint https://github.com/huudev/oxlint-plugin-solid/releases/download/v0.21.0/oxlint-plugin-solid.tgz
+pnpm add -D oxlint https://github.com/huudev/oxlint-plugin-solid/releases/download/v0.1.0/oxlint-plugin-solid.tgz
 ```
 
 The same package is published to GitHub Packages as `@huudev/oxlint-plugin-solid`. **GitHub's npm

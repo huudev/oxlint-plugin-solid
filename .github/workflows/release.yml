@@ -30,7 +30,7 @@ jobs:
         run: |
           echo "//npm.pkg.github.com/:_authToken=$GH_TOKEN" > "$RUNNER_TEMP/.npmrc"
           npm publish "$RUNNER_TEMP/oxlint-plugin-solid.tgz" \
-            --registry=https://npm.pkg.github.com --userconfig "$RUNNER_TEMP/.npmrc"
+            --registry=https://npm.pkg.github.com --tag latest --userconfig "$RUNNER_TEMP/.npmrc"
       # The registry above requires a token to install from; this tarball doesn't.
       - name: Attach the tarball to a GitHub release
-        run: gh release create "$TAG" "$RUNNER_TEMP/oxlint-plugin-solid.tgz" --title "$TAG" --generate-notes --verify-tag
+        run: gh release create "$TAG" "$RUNNER_TEMP/oxlint-plugin-solid.tgz" --title "$TAG" --generate-notes --verify-tag --latest
