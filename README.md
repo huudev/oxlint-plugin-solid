@@ -1,6 +1,6 @@
 # Solid Oxlint Plugin
 
-[![CI](https://github.com/huudev/eslint-plugin-solid/actions/workflows/ci.yml/badge.svg)](https://github.com/huudev/eslint-plugin-solid/actions/workflows/ci.yml)
+[![CI](https://github.com/huudev/oxlint-plugin-solid/actions/workflows/ci.yml/badge.svg)](https://github.com/huudev/oxlint-plugin-solid/actions/workflows/ci.yml)
 
 [Solid](https://www.solidjs.com/)-specific linting rules for [Oxlint](https://oxc.rs/docs/guide/usage/linter).
 This is a fork of [`eslint-plugin-solid`](https://github.com/solidjs/eslint-plugin-solid) 0.20.1,
@@ -10,11 +10,11 @@ ESLint is neither required nor supported. It supports both Solid 1.x and 2.0 API
 ## Installation
 
 The simplest way is the tarball attached to each
-[release](https://github.com/huudev/eslint-plugin-solid/releases). It needs no authentication, so it
+[release](https://github.com/huudev/oxlint-plugin-solid/releases). It needs no authentication, so it
 also works in CI and on hosts like Cloudflare Pages:
 
 ```sh
-pnpm add -D oxlint https://github.com/huudev/eslint-plugin-solid/releases/download/v0.21.0/oxlint-plugin-solid.tgz
+pnpm add -D oxlint https://github.com/huudev/oxlint-plugin-solid/releases/download/v0.21.0/oxlint-plugin-solid.tgz
 ```
 
 The same package is published to GitHub Packages as `@huudev/oxlint-plugin-solid`. **GitHub's npm

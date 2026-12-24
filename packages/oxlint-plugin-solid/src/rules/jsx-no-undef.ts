@@ -35,7 +35,7 @@ export default createRule<Options, MessageIds>({
     type: "problem",
     docs: {
       description: "Disallow references to undefined variables in JSX. Handles custom directives.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/jsx-no-undef.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/jsx-no-undef.md",
     },
     fixable: "code",
     schema: [

@@ -20,7 +20,7 @@ export default createRule({
     type: "problem",
     docs: {
       description: "Disallow javascript: URLs.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/jsx-no-script-url.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/jsx-no-script-url.md",
     },
     schema: [],
     messages: {

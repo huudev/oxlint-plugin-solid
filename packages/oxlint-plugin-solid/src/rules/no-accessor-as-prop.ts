@@ -27,7 +27,7 @@ export default createRule<Options, MessageIds>({
     docs: {
       description:
         "Disallow passing uncalled signal accessors or other functions as value-typed DOM element attributes.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-accessor-as-prop.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-accessor-as-prop.md",
     },
     hasSuggestions: true,
     schema: [],

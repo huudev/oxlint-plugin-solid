@@ -48,7 +48,7 @@ export default createRule<Options, MessageIds>({
     docs: {
       description:
         "Enforce running side-effectful setup (timers, global listeners, observers) inside `onSettled` instead of the component body.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/prefer-onSettled-for-side-effects.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/prefer-onSettled-for-side-effects.md",
     },
     schema: [],
     messages: {

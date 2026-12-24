@@ -261,7 +261,7 @@ export default createRule<Options, MessageIds>({
     docs: {
       description:
         "Enforce that reactivity (props, signals, memos, etc.) is properly used, so changes in those values will be tracked and update the view as expected.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/reactivity.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/reactivity.md",
     },
     schema: [
       {

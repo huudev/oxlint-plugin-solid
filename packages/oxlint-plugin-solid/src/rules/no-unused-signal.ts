@@ -20,7 +20,7 @@ export default createRule<Options, MessageIds>({
     docs: {
       description:
         "Disallow signals that are never written (use a plain value) or never read (dead state).",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-unused-signal.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-unused-signal.md",
     },
     hasSuggestions: true,
     schema: [],

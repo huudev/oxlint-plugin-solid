@@ -28,7 +28,7 @@ export default createRule<Options, MessageIds>({
     docs: {
       description:
         "Disallow writing signals or stores inside `createMemo`, the compute half of `createEffect`, or a component body, which are pure owned scopes.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-write-in-pure-computation.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-write-in-pure-computation.md",
     },
     schema: [],
     messages: {

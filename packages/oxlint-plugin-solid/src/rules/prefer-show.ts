@@ -10,7 +10,7 @@ export default createRule({
     docs: {
       description:
         "Enforce using Solid's `<Show />` component for conditionally showing content. Solid's compiler covers this case, so it's a stylistic rule only.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/prefer-show.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/prefer-show.md",
     },
     fixable: "code",
     schema: [],

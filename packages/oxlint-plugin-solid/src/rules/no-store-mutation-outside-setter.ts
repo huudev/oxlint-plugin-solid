@@ -34,7 +34,7 @@ export default createRule<Options, MessageIds>({
     docs: {
       description:
         "Disallow mutating a store's read proxy; store state changes only through the setter's mutable draft.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-store-mutation-outside-setter.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-store-mutation-outside-setter.md",
     },
     schema: [],
     messages: {

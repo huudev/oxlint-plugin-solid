@@ -29,7 +29,7 @@ export default createRule<Options, MessageIds>({
     docs: {
       description:
         "Disallow reactive primitives at module scope, where state is shared across SSR requests.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-module-scope-reactive-primitive.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-module-scope-reactive-primitive.md",
     },
     schema: [],
     messages: {

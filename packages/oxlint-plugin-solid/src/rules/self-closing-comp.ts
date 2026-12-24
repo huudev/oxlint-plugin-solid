@@ -43,7 +43,7 @@ export default createRule<Options, MessageIds>({
     type: "layout",
     docs: {
       description: "Disallow extra closing tags for components without children.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/self-closing-comp.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/self-closing-comp.md",
     },
     fixable: "code",
     schema: [

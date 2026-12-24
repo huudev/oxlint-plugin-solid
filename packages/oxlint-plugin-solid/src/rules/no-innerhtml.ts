@@ -11,7 +11,7 @@ export default createRule<Options, MessageIds>({
     docs: {
       description:
         "Disallow usage of the innerHTML attribute, which can often lead to security vulnerabilities.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-innerhtml.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-innerhtml.md",
     },
     fixable: "code",
     hasSuggestions: true,

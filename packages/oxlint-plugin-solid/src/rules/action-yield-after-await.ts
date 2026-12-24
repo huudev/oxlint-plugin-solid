@@ -12,7 +12,7 @@ export default createRule({
     type: "problem",
     docs: {
       description: "Require a bare yield after await in Solid action generators.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/action-yield-after-await.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/action-yield-after-await.md",
     },
     fixable: "code",
     schema: [],

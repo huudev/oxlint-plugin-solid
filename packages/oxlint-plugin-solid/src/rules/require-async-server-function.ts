@@ -25,7 +25,7 @@ export default createRule<Options, MessageIds>({
     type: "problem",
     docs: {
       description: "Require server functions to be async, matching their client-side contract.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/require-async-server-function.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/require-async-server-function.md",
     },
     fixable: "code",
     schema: [],

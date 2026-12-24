@@ -24,7 +24,7 @@ export default createRule({
     docs: {
       description:
         "Disallow early returns in components. Solid components only run once, and so conditionals should be inside JSX.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/components-return-once.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/components-return-once.md",
     },
     fixable: "code",
     schema: [],

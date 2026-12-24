@@ -7,7 +7,7 @@ export default createRule({
     type: "problem",
     docs: {
       description: "Disallow usage of type-unsafe event handlers.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-array-handlers.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-array-handlers.md",
     },
     schema: [],
     messages: {

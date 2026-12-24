@@ -29,7 +29,7 @@ export default createRule<Options, MessageIds>({
     docs: {
       description:
         "Enforce using only Solid-specific namespaced attribute names (i.e. `'on:'` in `<div on:click={...} />`).",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-unknown-namespaces.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-unknown-namespaces.md",
     },
     hasSuggestions: true,
     schema: [

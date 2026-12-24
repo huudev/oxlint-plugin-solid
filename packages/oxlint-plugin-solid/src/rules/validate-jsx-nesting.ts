@@ -355,7 +355,7 @@ export default createRule<Options, MessageIds>({
     docs: {
       description:
         "Disallow HTML nesting the browser refuses to keep, like `<p><div /></p>`, which silently renders a different DOM than the JSX describes.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/validate-jsx-nesting.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/validate-jsx-nesting.md",
     },
     schema: [],
     messages: {

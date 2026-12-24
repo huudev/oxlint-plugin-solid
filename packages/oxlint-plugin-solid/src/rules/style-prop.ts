@@ -17,7 +17,7 @@ export default createRule<Options, MessageIds>({
       description:
         "Require CSS properties in the `style` prop to be valid and kebab-cased (ex. 'font-size'), not camel-cased (ex. 'fontSize') like in React, " +
         "and that property values with dimensions are strings, not numbers with implicit 'px' units.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/style-prop.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/style-prop.md",
     },
     fixable: "code",
     schema: [

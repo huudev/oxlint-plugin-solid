@@ -10,10 +10,10 @@
     "solid",
     "solidjs"
   ],
-  "homepage": "https://github.com/huudev/eslint-plugin-solid#readme",
+  "homepage": "https://github.com/huudev/oxlint-plugin-solid#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/huudev/eslint-plugin-solid.git",
+    "url": "git+https://github.com/huudev/oxlint-plugin-solid.git",
     "directory": "packages/oxlint-plugin-solid"
   },
   "license": "MIT",

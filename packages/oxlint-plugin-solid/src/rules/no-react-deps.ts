@@ -6,7 +6,7 @@ export default createRule({
     type: "problem",
     docs: {
       description: "Disallow usage of dependency arrays in `createEffect` and `createMemo`.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-react-deps.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-react-deps.md",
     },
     fixable: "code",
     schema: [],

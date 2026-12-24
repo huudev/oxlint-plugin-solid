@@ -8,7 +8,7 @@ export default createRule({
     docs: {
       description:
         "Disallow usage of APIs that use ES6 Proxies, only to target environments that don't support them.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-proxy-apis.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-proxy-apis.md",
     },
     schema: [],
     messages: {

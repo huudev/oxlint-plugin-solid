@@ -41,7 +41,7 @@ export default createRule<Options, MessageIds>({
     docs: {
       description:
         "Disallow browser-only globals inside server functions, which run exclusively on the server.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-browser-globals-in-server-function.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-browser-globals-in-server-function.md",
     },
     schema: [],
     messages: {

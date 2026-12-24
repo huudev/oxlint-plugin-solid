@@ -49,7 +49,7 @@ export default createRule<Options, MessageIds>({
     docs: {
       description:
         'Enforce that "use server" directives are placed where the compiler honors them, and that module-level directive files export working server functions.',
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/valid-use-server.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/valid-use-server.md",
     },
     schema: [
       {

@@ -17,7 +17,7 @@ export default createRule<Options, MessageIds>({
     docs: {
       description:
         "Require the two-argument `createEffect(compute, effect)` form used by Solid 2.0.",
-      url: "https://github.com/huudev/eslint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-single-arg-create-effect.md",
+      url: "https://github.com/huudev/oxlint-plugin-solid/blob/main/packages/oxlint-plugin-solid/docs/no-single-arg-create-effect.md",
     },
     schema: [],
     messages: {
